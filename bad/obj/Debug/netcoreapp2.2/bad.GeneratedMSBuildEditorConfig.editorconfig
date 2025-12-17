@@ -1,0 +1,8 @@
+is_global = true
+build_property.RootNamespace = bad
+build_property.ProjectDir = /home/pedro-desktop/RiderProjects/RefatorandoTestesUnidades/7182/bad/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 
